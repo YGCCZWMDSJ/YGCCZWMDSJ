@@ -1,10 +1,15 @@
-- 👋 Hi, I’m @YGCCZWMDSJ
-- 👀 I’m interested in security and space.
-- 🌱 I’m currently learning penetration，Next target: oscp
-- 💞️ I’m looking to collaborate on 3D puzzle and plate carving
-- 📫 How to reach me ,my mail ,heihei 
-- 我的个人网站：http://www.mf.zxxbamboo.xyz/
-- <诚心交友>
+- 👋 你们好, 我是 @YGCCZWMDSJ，来自中国
+- 👀 我对网络空间安全方面有着浓厚的兴趣，并立誓要将其视为自己奋斗终身的事业之一
+- 🌱 2025年9月，我完成了自己的阶段目标。下一个阶段，2025年-2026年，我将为考取托福110和osep证书努力
+- 🎶 我想要成为偏工程实践类的国际网安专家
+- 💞️ 希望找到有共同爱好的朋友：
+-   我非常喜欢3d金属立体拼图方面的内容，未来一定会做一个相关公司的股东
+-   我正在酝酿着一些科幻小说，我希望自己能为祖国的太空事业做想象方面的贡献
+-   我是毛泽东诗词的爱好者，现在我正在结合毛泽东传和毛选，希望能借此形成自己的人生理论体系
+-   我唯一打算长玩的游戏是p社的Stellaris（群星），我是一位全款dlc铁人档玩家，忠诚的到现在为止都没有开过控制台和加过mod，从第一局直接上铁人档到现在，未来估计也会这么持续下去
+- 📫 如果你想找我，你可以通过github的问题栏目找我，或者我的邮箱：zxxbamboo10@gmail.com
+- 我的个人网站：http://www.mf.zxxbamboo.xyz/，目前正在进行服务器转移，暂时没办法用了，望周知
+- 我认为世界就是一个草台班子，当代年轻人更应该抱团互助，世界是属于我们的，我们所想要的是我们迟早会得到的，所以不必着急不必焦虑。找到一个点，以完善的理论体系去解构，以重复简单的步骤去做它，越是年轻就越要珍惜时间，越要能忍下枯燥，越是不能放弃和自己做斗争。梦想并不是随着时间的推移而是随着止步不前而萎缩，路过并驻足观看这段话的朋友啊，请用“你不想在xx岁成为一个怎么样的人吗？”开始你接下来的生涯
 <!---
 YGCCZWMDSJ/YGCCZWMDSJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
