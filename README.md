@@ -10,6 +10,7 @@
 - 📫 如果你想找我，你可以通过github的问题栏目找我，或者我的邮箱：zxxbamboo10@gmail.com
 - 我的个人网站：目前正在进行服务器转移，暂时没办法用了，望周知
 - 我认为世界就是一个草台班子，当代年轻人更应该抱团互助，世界是属于我们的，我们所想要的是我们迟早会得到的，所以不必着急不必焦虑。找到一个点，以完善的理论体系去解构，以重复简单的步骤去做它，越是年轻就越要珍惜时间，越要能忍下枯燥，越是不能放弃和自己做斗争。梦想并不是随着时间的推移而是随着止步不前而萎缩，路过并驻足观看这段话的朋友啊，请用“你不想在xx岁成为一个怎么样的人吗？”开始你接下来的生涯
+- 你愿意和我交个朋友吗？
 <!---
 YGCCZWMDSJ/YGCCZWMDSJ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
